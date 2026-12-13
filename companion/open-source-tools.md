@@ -6,10 +6,10 @@ The exercises in the book use open source tools built in the region and publishe
 
 - **Najjab**, a first hours incident guide for the six GCC states and the three financial free zones: who must be notified and by when, computed from a discovery timestamp, with playbooks, notice drafts and tabletop exercises. Used in Exercise 4.3. https://najjab.3li.info and https://github.com/SiteQ8/Najjab
 - **Sadu**, a compliance register for the Central Bank of Kuwait's Cyber and Operational Resilience Framework with a crosswalk to ISO/IEC 27001, PCI DSS v4.0.1 and the SWIFT Customer Security Controls Framework. https://sadu.3li.info and https://github.com/SiteQ8/Sadu
-- **Senyar**, a compliance register for Qatar's National Information Assurance Policy. https://github.com/SiteQ8/Senyar
+- **Senyar**, a compliance register for Qatar's National Information Assurance Standard. https://github.com/SiteQ8/Senyar
 - **Kuwait NBCC Toolkit**, a bilingual compliance tool for the National Basic Cybersecurity Controls adopted by NCSC Decision No. 2 of 2026. https://github.com/SiteQ8/Kuwait-NBCC
-- **Miyar**, security architecture checklists across jurisdictions. https://github.com/SiteQ8/Miyar
-- **Bunyan**, reference security architectures for learning and proposing designs. https://github.com/SiteQ8/Bunyan
+- **Miyar**, bilingual security architecture checklists with a graphical interface, starting with the Central Bank of Kuwait's Cyber and Operational Resilience Framework, with other jurisdictions planned. https://github.com/SiteQ8/Miyar
+- **Bunyan**, an open handbook, design pattern catalogue and design advisor for learning security architecture and proposing designs. https://github.com/SiteQ8/Bunyan
 
 ## Operational technology
 
