@@ -1,7 +1,7 @@
 # Cybersecurity in the Gulf
 
 **Foundations, Regulation, and Practice for the GCC States**  
-by Ali AlEnezi. 2026 edition. **[Paperback](https://www.amazon.com/dp/B0HM6QFZDB)** · **[Kindle](https://www.amazon.com/dp/B0HM2WZM7C)** on Amazon
+by Ali AlEnezi. 2026 edition, revised December 2026. **[Paperback](https://www.amazon.com/dp/B0HM6QFZDB)** · **[Kindle](https://www.amazon.com/dp/B0HM2WZM7C)** on Amazon
 
 <p align="center">
   <img src="docs/cover.png" alt="Cover of Cybersecurity in the Gulf" width="320">
@@ -18,7 +18,7 @@ On sale now on Amazon:
 - Paperback: **https://www.amazon.com/dp/B0HM6QFZDB**
 - Kindle: **https://www.amazon.com/dp/B0HM2WZM7C**
 
-Paperback (7 by 10 inch) and Kindle editions. ISBN 979-8178793312, imprint Independently published. Companion site: https://cyberingulf.3li.info
+Paperback (7 by 10 inch) and Kindle editions. ISBN 979-8178793312, imprint Independently published. The revised printing of December 2026 is current to 13 December 2026. Companion site: https://cyberingulf.3li.info
 
 ## Contents of the 2026 edition
 
