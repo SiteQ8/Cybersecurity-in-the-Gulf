@@ -219,6 +219,49 @@ footer .cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 
 .sister{margin-top:22px;font-size:.95rem;opacity:.9;max-width:60ch}
 .sister a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .sister span[lang=ar]{font-weight:700;unicode-bidi:isolate}
+
+/* research */
+.rs { width: 100%; margin-top: 36px; border-collapse: collapse; }
+.rs thead th { padding: 0 0 10px; text-align: left; font-family: var(--sans); font-weight: 500; font-size: 14px; color: var(--slate); }
+.rs tbody tr { border-top: 1px solid var(--line); }
+.rs tbody tr:last-child { border-bottom: 1px solid var(--line); }
+.rs tbody th, .rs td { padding: 22px 0; vertical-align: top; text-align: left; font-weight: 400; }
+.rs tbody th { width: 46%; padding-right: 40px; font-family: var(--sans); font-weight: 700; font-size: 18px; line-height: 1.4; letter-spacing: -0.01em; color: var(--night); }
+.rs tbody th > a { color: inherit; text-decoration-color: var(--gold); }
+.rs th span, .rs td span { display: block; margin-top: 4px; font-family: var(--serif); font-weight: 400; font-size: 17px; line-height: 1.5; letter-spacing: 0; color: var(--slate); }
+.rs-when { width: 16%; font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+.rs-now { width: 25%; padding-right: 24px !important; }
+.rs-now b { display: block; font-family: var(--sans); font-weight: 700; font-size: 23px; line-height: 1.2; letter-spacing: -0.015em; color: var(--night); }
+.rs-ch { font-family: var(--sans); font-weight: 600; font-size: 16px; line-height: 1.6; color: var(--gold-ink); }
+.rs-more { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 40px 72px; margin-top: 56px; }
+.rs-more h3 { font-size: 20px; margin-bottom: 14px; }
+.rs-log, .rs-papers { list-style: none; margin: 0; padding: 0; }
+.rs-log li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); }
+.rs-log time { font-family: var(--sans); font-weight: 600; font-size: 15px; line-height: 1.7; color: var(--gold-ink); }
+.rs-log b { display: block; font-family: var(--sans); font-weight: 600; font-size: 17px; line-height: 1.45; color: var(--ink); }
+.rs-log span, .rs-papers span { display: block; margin-top: 2px; font-size: 17px; line-height: 1.5; color: var(--slate); }
+.rs-fig { margin: 0; padding: 20px 0 16px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.rs-line { display: block; width: 100%; height: auto; overflow: visible; }
+.rs-line path { fill: none; stroke: var(--gold); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.rs-line circle { fill: var(--night); }
+.rs-fig figcaption { display: flex; justify-content: space-between; margin-top: 10px; font-family: var(--sans); font-size: 15px; color: var(--slate); }
+.rs-fig figcaption b { font-size: 18px; color: var(--night); margin-right: 4px; }
+.rs-note { margin: 14px 0 36px; font-size: 17px; line-height: 1.5; color: var(--slate); }
+.rs-papers { display: grid; gap: 18px; }
+.rs-papers a { font-family: var(--sans); font-weight: 600; font-size: 17px; line-height: 1.45; color: var(--ink); text-decoration-color: var(--gold); }
+@media (max-width: 820px) {
+  .rs, .rs tbody, .rs tr, .rs th, .rs td { display: block; width: auto; }
+  .rs thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .rs tbody tr { padding: 22px 0; }
+  .rs tbody th, .rs td { padding: 0; width: auto; }
+  .rs-when { margin-top: 12px; color: var(--slate); }
+  .rs-now { margin-top: 2px; }
+  .rs-ch { margin-top: 8px; }
+  .rs-ch::before { content: attr(data-w) " "; font-weight: 400; color: var(--slate); }
+  .rs-more { grid-template-columns: 1fr; margin-top: 40px; }
+  .rs-log li { grid-template-columns: 92px minmax(0, 1fr); }
+}
+/* end research */
 </style>
 </head>
 <body>
@@ -487,7 +530,74 @@ footer .cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 
     </div>
   </section>
 
-  <section id="author">
+  <section id="research">
+    <div class="wrap">
+      <h2>Research behind the book</h2>
+      <p class="lead">The book stands on work that keeps running: domains measured every week, vulnerabilities read every hour, and laws and frameworks read in their official texts. Each update of the book draws on it.</p>
+      <table class="rs">
+        <thead><tr><th scope="col">What is followed</th><th scope="col">How often</th><th scope="col">Latest result</th><th scope="col">Chapters</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row"><a href="https://gbaseline.3li.info/en/">Domain settings in the Arabian Gulf states</a><span>Email, encryption and DNS in six sectors, with the data of every issue.</span></th>
+            <td class="rs-when">Every Sunday</td>
+            <td class="rs-now"><b data-now="domains">14,759 domains</b><span data-now="issue">Issue 11, 20 December 2026</span></td>
+            <td class="rs-ch" data-w="Chapters">4, 7, 8, 13 and 20</td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://cve.3li.info/">Published vulnerabilities</a><span>Every new record in the CVE List, rendered in Arabic, and which of them are being exploited.</span></th>
+            <td class="rs-when">Every hour</td>
+            <td class="rs-now"><b data-now="cves">21,002 records</b><span>in the last 30 days</span></td>
+            <td class="rs-ch" data-w="Chapters">2 and 19</td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://kwtcyberwatch.3li.info/">Look-alike domains</a><span>Names that imitate bodies in Kuwait in Certificate Transparency logs, and the same <a href="https://qacyberwatch.3li.info/">for Qatar</a>.</span></th>
+            <td class="rs-when">Several times a day</td>
+            <td class="rs-now"><b data-now="certs">422,144 certificates</b><span data-now="read">in one reading on 22 December 2026</span></td>
+            <td class="rs-ch" data-w="Chapters">7 and 19</td>
+          </tr>
+          <tr>
+            <th scope="row">Laws and frameworks<span>The controls of the <a href="https://sadu.3li.info/">Central Bank of Kuwait</a>, <a href="https://knbcc.3li.info/">Kuwait’s national centre</a>, <a href="https://rawshan.3li.info/">Saudi Arabia</a> and <a href="https://senyar.3li.info/">Qatar</a>, as their texts state them.</span></th>
+            <td class="rs-when">Every week</td>
+            <td class="rs-now"><b>1,383 controls</b><span>in four frameworks, last reviewed on 20 December 2026</span></td>
+            <td class="rs-ch" data-w="Chapters">3, 4 and 17</td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="https://asli.3li.info/">Official channels</a><span>The websites and apps of bodies in Kuwait as they announce them, so people can tell the real one from the copy.</span></th>
+            <td class="rs-when">Every Sunday</td>
+            <td class="rs-now"><b>23 bodies</b><span>in a register that is checked automatically</span></td>
+            <td class="rs-ch" data-w="Chapter">21</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="rs-more">
+        <div>
+          <h3>Issued in 2026, and where it went</h3>
+          <ol class="rs-log">
+            <li><time datetime="2026-04">April</time><div><b>Kuwait, National Basic Cybersecurity Controls</b><span>Chapters 3 and 4 and Appendix D, with a toolkit that measures readiness against them.</span></div></li>
+            <li><time datetime="2026-06">June</time><div><b>Oman, cybercrime law, Royal Decree 61 of 2026</b><span>Chapters 3 and 4 and Appendix K.</span></div></li>
+            <li><time datetime="2026-10">October</time><div><b>Saudi Arabia, schedule of cybersecurity violations and penalties</b><span>Chapter 4 and Appendix E.</span></div></li>
+            <li><time datetime="2026-11">November</time><div><b>Central Bank of Kuwait, Open Banking Regulatory Framework</b><span>Chapters 9 and 17.</span></div></li>
+            <li><time datetime="2026-12">December</time><div><b>Saudi Arabia, National Cryptographic Standards, second edition</b><span>Chapters 3, 6, 13 and 22.</span></div></li>
+          </ol>
+        </div>
+        <div>
+          <h3>Domains that stop spoofed mail</h3>
+          <figure class="rs-fig">
+            <svg class="rs-line" viewBox="0 0 560 150" role="img" aria-label="Share of domains that stop mail sent in their name by others, from 18.8% on 16 October to 20.2% on 20 December 2026"><path d="M8.0 117.3L33.1 113.5L91.7 88.4L150.3 75.5L208.9 69.5L267.4 62.2L326.0 57.0L384.6 48.4L443.2 45.9L501.8 39.0L552.0 32.7"/><circle cx="8.0" cy="117.3" r="5"/><circle cx="33.1" cy="113.5" r="3"/><circle cx="91.7" cy="88.4" r="3"/><circle cx="150.3" cy="75.5" r="3"/><circle cx="208.9" cy="69.5" r="3"/><circle cx="267.4" cy="62.2" r="3"/><circle cx="326.0" cy="57.0" r="3"/><circle cx="384.6" cy="48.4" r="3"/><circle cx="443.2" cy="45.9" r="3"/><circle cx="501.8" cy="39.0" r="3"/><circle cx="552.0" cy="32.7" r="5"/></svg>
+            <figcaption><span><b>18.8%</b> 16 October</span><span data-now="last"><b>20.2%</b> 20 December</span></figcaption>
+          </figure>
+          <p class="rs-note">The share across the six Arabian Gulf states, with one more measurement every Sunday.</p>
+          <h3>Published research</h3>
+          <ul class="rs-papers">
+            <li><a href="https://www.researchgate.net/publication/384449388">Raising the cybersecurity readiness of government bodies in Kuwait by applying the CIS Controls</a><span>Research paper in Arabic, ResearchGate</span></li>
+            <li><a href="https://www.cisecurity.org/insights/white-papers/cis-controls-v8-1-2-worksheet-arabic">CIS Controls v8.1.2 Worksheet, Arabic</a><span>Published by the Center for Internet Security on 10 June 2026</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mist" id="author">
     <div class="wrap author">
       <img src="author.png" width="168" height="168" loading="lazy" alt="Ali AlEnezi">
       <div>
@@ -497,7 +607,7 @@ footer .cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 
     </div>
   </section>
 
-  <section class="mist" id="questions">
+  <section id="questions">
     <div class="wrap">
       <h2>Questions</h2>
       <div class="faq">
@@ -561,5 +671,6 @@ and Practice for the GCC States. First edition. ISBN 979-8178793312.</pre>
     </div>
   </div>
 </footer>
+<script src="research.js" defer></script>
 </body>
 </html>
