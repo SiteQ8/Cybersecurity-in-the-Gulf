@@ -25,7 +25,7 @@ The book stands on work that keeps running: domains measured every week, vulnera
 
 The author's published research includes a paper on [raising the cybersecurity readiness of government bodies in Kuwait by applying the CIS Controls](https://www.researchgate.net/publication/384449388) and the Arabic CIS Controls v8.1.2 worksheet, published by the Center for Internet Security on 10 June 2026.
 
-All the tools he has made are listed on one page, [chapter by chapter](https://cyberingulf.3li.info/tools/), each with what it adds.
+After each chapter there are [things to try](https://cyberingulf.3li.info/tools/) in the tools he has built.
 
 ## The editions
 
@@ -82,7 +82,7 @@ Every chapter opens with learning objectives and closes with a summary, key term
 | [`companion/course-map.md`](companion/course-map.md) | A fourteen week syllabus built on the book, with activities and assessments |
 | [`companion/templates/`](companion/templates/) | Spreadsheet templates for the regime inventory, the crosswalk and the incident notification register used in the Chapter 4 exercises |
 | [`companion/open-source-tools.md`](companion/open-source-tools.md) | The open source tools referred to in the exercises |
-| [`docs/tools/`](https://cyberingulf.3li.info/tools/) | All the tools of the author, chapter by chapter |
+| [`docs/tools/`](https://cyberingulf.3li.info/tools/) | What to try after each chapter, in the author’s tools |
 | [`ERRATA.md`](ERRATA.md) | Corrections since printing |
 
 ## For lecturers
