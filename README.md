@@ -1,7 +1,7 @@
 # Cybersecurity in the Gulf
 
 **Foundations, Regulation, and Practice for the GCC States**  
-by Ali AlEnezi. 2026 edition, revised December 2026. **[Paperback](https://www.amazon.com/dp/B0HM6QFZDB)** · **[Kindle](https://www.amazon.com/dp/B0HM2WZM7C)** on Amazon
+by Ali AlEnezi. 2026 edition, revised December 2026. In [paperback](https://www.amazon.com/dp/B0HM6QFZDB) and on [Kindle](https://www.amazon.com/dp/B0HM2WZM7C).
 
 <p align="center">
   <img src="docs/cover.png" alt="Cover of Cybersecurity in the Gulf" width="320">
@@ -11,14 +11,28 @@ A cybersecurity textbook written in the Gulf, for the Gulf. It treats the six st
 
 This repository is the public companion to the book. It carries the table of contents, course materials, templates for the exercises, errata and links to the open source tools used in the text. The book itself is sold on Amazon in [paperback](https://www.amazon.com/dp/B0HM6QFZDB) and [Kindle](https://www.amazon.com/dp/B0HM2WZM7C) editions; it is not available here.
 
-## Where to buy
+## The research behind it
 
-On sale now on Amazon:
+The book stands on work that keeps running: domains measured every week, vulnerabilities read every hour, and laws and frameworks read in their official texts. Each update of the book draws on it. The latest results are on the [research part of the site](https://cyberingulf.3li.info/#research).
 
-- Paperback: **https://www.amazon.com/dp/B0HM6QFZDB**
-- Kindle: **https://www.amazon.com/dp/B0HM2WZM7C**
+| What is followed | How often | Result | Chapters |
+|:--|:--|:--|:--|
+| [Domain settings in the Arabian Gulf states](https://gbaseline.3li.info/en/) | Every Sunday | 14,759 domains in issue 11, 20 December 2026 | 4, 7, 8, 13 and 20 |
+| [Published vulnerabilities, in Arabic](https://cve.3li.info/) | Every hour | More than 21,000 records in thirty days, December 2026 | 2 and 19 |
+| [Look-alike domains of bodies in Kuwait](https://kwtcyberwatch.3li.info/) and [in Qatar](https://qacyberwatch.3li.info/) | Several times a day | 422,144 certificates in one reading on 22 December 2026 | 7 and 19 |
+| Controls of the [Central Bank of Kuwait](https://sadu.3li.info/), [Kuwait's national centre](https://knbcc.3li.info/), [Saudi Arabia](https://rawshan.3li.info/) and [Qatar](https://senyar.3li.info/) | Every week | 1,383 controls in four frameworks, last reviewed on 20 December 2026 | 3, 4 and 17 |
+| [Official channels of bodies in Kuwait](https://asli.3li.info/) | Every Sunday | 23 bodies in the register | 21 |
 
-Paperback (7 by 10 inch) and Kindle editions. ISBN 979-8178793312, imprint Independently published. The revised printing of December 2026 is current to 13 December 2026. Companion site: https://cyberingulf.3li.info
+The author's published research includes a paper on [raising the cybersecurity readiness of government bodies in Kuwait by applying the CIS Controls](https://www.researchgate.net/publication/384449388) and the Arabic CIS Controls v8.1.2 worksheet, published by the Center for Internet Security on 10 June 2026.
+
+All the tools he has made are listed on one page, [chapter by chapter](https://cyberingulf.3li.info/tools/), each with what it adds.
+
+## The editions
+
+- Paperback, 7 by 10 inch, ISBN 979-8178793312, [on Amazon](https://www.amazon.com/dp/B0HM6QFZDB)
+- Kindle, [on Amazon](https://www.amazon.com/dp/B0HM2WZM7C)
+
+The revised printing of December 2026 is current to 13 December 2026.
 
 ## Contents of the 2026 edition
 
@@ -68,6 +82,7 @@ Every chapter opens with learning objectives and closes with a summary, key term
 | [`companion/course-map.md`](companion/course-map.md) | A fourteen week syllabus built on the book, with activities and assessments |
 | [`companion/templates/`](companion/templates/) | Spreadsheet templates for the regime inventory, the crosswalk and the incident notification register used in the Chapter 4 exercises |
 | [`companion/open-source-tools.md`](companion/open-source-tools.md) | The open source tools referred to in the exercises |
+| [`docs/tools/`](https://cyberingulf.3li.info/tools/) | All the tools of the author, chapter by chapter |
 | [`ERRATA.md`](ERRATA.md) | Corrections since printing |
 
 ## For lecturers

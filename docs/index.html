@@ -67,6 +67,9 @@ p { margin: 0 0 16px; }
 .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 60px; }
 .mark { display: flex; align-items: center; gap: 10px; font-family: var(--sans); font-weight: 800; color: var(--white); text-decoration: none; letter-spacing: -0.01em; font-size: 17px; }
 .bar .btn { font-size: 15px; padding: 8px 14px; }
+.where { display: flex; gap: 26px; margin-inline-start: auto; margin-inline-end: 14px; }
+.where a { font-family: var(--sans); font-size: 15px; font-weight: 500; color: var(--frost); text-decoration: none; }
+.where a:hover { color: var(--white); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 6px; }
 
 /* hero */
 .hero { background: var(--night); color: var(--white); position: relative; overflow: hidden; }
@@ -213,6 +216,7 @@ footer .cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 
   .mark { font-size: 15px; }
   .mark .full { display: none; }
   .bar .btn { font-size: 14px; padding: 7px 11px; }
+  .where { display: none; }
 }
 /* an instrument code never breaks at its hyphen */
 .nobr { white-space: nowrap; }
@@ -233,6 +237,9 @@ footer .cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 
 .rs-now { width: 25%; padding-right: 24px !important; }
 .rs-now b { display: block; font-family: var(--sans); font-weight: 700; font-size: 23px; line-height: 1.2; letter-spacing: -0.015em; color: var(--night); }
 .rs-ch { font-family: var(--sans); font-weight: 600; font-size: 16px; line-height: 1.6; color: var(--gold-ink); }
+.rs-all { margin: 28px 0 0; font-size: 17px; color: var(--slate); }
+.rs-all a { font-family: var(--sans); font-weight: 600; font-size: 18px; color: var(--ink); text-decoration-color: var(--gold); margin-inline-end: 10px; }
+.rs-all b { font-weight: 600; color: var(--ink); }
 .rs-more { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 40px 72px; margin-top: 56px; }
 .rs-more h3 { font-size: 20px; margin-bottom: 14px; }
 .rs-log, .rs-papers { list-style: none; margin: 0; padding: 0; }
@@ -270,6 +277,7 @@ footer .cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 
 <div class="bar">
   <div class="wrap">
     <a class="mark" href="#top" aria-label="Cybersecurity in the Gulf, back to top"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><polygon points="32,6 58,32 32,58 6,32" fill="none" stroke="#C9A227" stroke-width="4"/><rect x="13.6" y="13.6" width="36.8" height="36.8" fill="none" stroke="#C9A227" stroke-width="4"/></svg><span class="full">Cybersecurity in the Gulf</span></a>
+    <nav class="where" aria-label="On this site"><a href="#research">Research</a><a href="tools/">Tools</a></nav>
     <div class="buy">
       <a class="btn btn-paper" href="https://www.amazon.com/dp/B0HM6QFZDB">Paperback</a>
       <a class="btn btn-kindle" href="https://www.amazon.com/dp/B0HM2WZM7C">Kindle</a>
@@ -569,6 +577,7 @@ footer .cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 
           </tr>
         </tbody>
       </table>
+      <p class="rs-all"><a href="tools/">The tools, chapter by chapter</a> <span><b data-tools>122</b> tools made by the author, each with what it adds to its chapter.</span></p>
       <div class="rs-more">
         <div>
           <h3>Issued in 2026, and where it went</h3>
