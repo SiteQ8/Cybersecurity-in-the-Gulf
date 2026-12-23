@@ -71,7 +71,7 @@ The revised printing of December 2026 is current to 13 December 2026.
 22. Emerging Technologies
 23. Cyber Resilience and National Strategy
 
-**Appendices:** regulatory quick reference for the six states; a fourteen week course map; the open source companions; four instruments in depth, Kuwait's National Basic Cybersecurity Controls (Decision No. 2 of 2026) with all 44 controls and a roadmap, Saudi Arabia's Essential Cybersecurity Controls ECC-2:2024 subdomain by subdomain, the Central Bank of Kuwait's Cyber and Operational Resilience Framework baseline by baseline, and Qatar's National Information Assurance Standard domain by domain, each with a crosswalk; a chronology of Gulf cybersecurity from 1981 to 2026; acronyms; a research agenda for Gulf universities; the Emirati, Bahraini and Omani instruments; the notification clocks the instruments state in numbers; glossary; index.
+**Appendices:** regulatory quick reference for the six states; a fourteen-week course map; the open source companions; four instruments in depth, Kuwait's National Basic Cybersecurity Controls (Decision No. 2 of 2026) with all 44 controls and a roadmap, Saudi Arabia's Essential Cybersecurity Controls ECC-2:2024 subdomain by subdomain, the Central Bank of Kuwait's Cyber and Operational Resilience Framework baseline by baseline, and Qatar's National Information Assurance Standard domain by domain, each with a crosswalk; a chronology of Gulf cybersecurity from 1981 to 2026; acronyms; a research agenda for Gulf universities; the Emirati, Bahraini and Omani instruments; the notification clocks the instruments state in numbers; glossary; index.
 
 Every chapter opens with learning objectives and closes with a summary, key terms, review questions, research exercises and sources, and every chapter covers all six states.
 
@@ -79,7 +79,7 @@ Every chapter opens with learning objectives and closes with a summary, key term
 
 | Path | What it is |
 |:--|:--|
-| [`companion/course-map.md`](companion/course-map.md) | A fourteen week syllabus built on the book, with activities and assessments |
+| [`companion/course-map.md`](companion/course-map.md) | A fourteen-week syllabus built on the book, with activities and assessments |
 | [`companion/templates/`](companion/templates/) | Spreadsheet templates for the regime inventory, the crosswalk and the incident notification register used in the Chapter 4 exercises |
 | [`companion/open-source-tools.md`](companion/open-source-tools.md) | The open source tools referred to in the exercises |
 | [`docs/tools/`](https://cyberingulf.3li.info/tools/) | What to try after each chapter, in the author’s tools |

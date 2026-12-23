@@ -1,8 +1,8 @@
 # Course map
 
-This page maps *Cybersecurity in the Gulf* to a fourteen week semester course. The whole book supports a semester; Part I can also be taught alone as a short course of four to six sessions, and Parts III and IV as a second semester for specialists.
+This page maps *Cybersecurity in the Gulf* to a fourteen-week semester course. The whole book supports a semester; Part I can also be taught alone as a short course of four to six sessions, and Parts III and IV as a second semester for specialists.
 
-## Suggested fourteen week syllabus
+## Suggested fourteen-week syllabus
 
 | Week | Topic | Reading | Activity | Assessment |
 |:--|:--|:--|:--|:--|
